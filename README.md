@@ -1,3 +1,5 @@
+> **This repository is archived (29 November 2026) and read-only.** Its code now lives inside [hive-mind](https://github.com/danielstewart77/hive-mind), at [`modules/hive-surfaces`](https://github.com/danielstewart77/hive-mind/tree/master/modules/hive-surfaces). Make changes there; history, issues and pull requests here stay readable. To install the package on its own: `pip install "hive-surfaces @ git+https://github.com/danielstewart77/hive-mind.git@master#subdirectory=modules/hive-surfaces"` (or name a `hive-surfaces-vX.Y.Z` release tag in place of `master`).
+
 # hive-surfaces
 
 The Telegram and Discord surfaces every hive mind runs.
